@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en" class="h-100">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio</title>
+
+  <!-- Local Bootstrap CSS -->
+  <link href="assets/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      text-shadow: 0 .05rem .1rem rgba(0, 0, 0, .5);
+      box-shadow: inset 0 0 5rem rgba(0, 0, 0, .5);
+      background-color: #121212;
+    }
+
+    .cover-container {
+      max-width: 900px;
+    }
+
+    .nav-masthead .nav-link {
+      color: rgba(255, 255, 255, .6);
+      border-bottom: .25rem solid transparent;
+    }
+
+    .nav-masthead .nav-link:hover {
+      border-bottom-color: rgba(255, 255, 255, .4);
+    }
+
+    .nav-masthead .active {
+      color: #fff;
+      border-bottom-color: #fff;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+
+    .progress {
+      height: 20px;
+    }
+
+    .progress-bar {
+      background-color: #0d6efd;
+    }
+
+    .profile-img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid white;
+    }
+
+    footer {
+      padding: 30px 0;
+    }
+  </style>
+</head>
+
+<body class="text-center text-white">
+
+<div class="cover-container d-flex w-100 h-100 p-3 mx-auto flex-column">
+
+  <!-- Header -->
+  <header class="mb-auto">
+    <div>
+      <h3 class="float-md-start mb-0">My Portfolio</h3>
+      <nav class="nav nav-masthead justify-content-center float-md-end">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About Me</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HOME -->
+  <section id="home">
+    <img src="pic.jpg" class="profile-img mb-4" alt="Profile Image">
+
+    <h1>Hello, I'm Nida Sahar</h1>
+    <p class="lead">
+      Student of Computer System Engineering
+    </p>
+    <a href="#projects" class="btn btn-lg btn-light fw-bold mt-3">
+      View My Work
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h1>About Me</h1>
+    <br><p class="lead">
+      A dedicated learner passionate to enhance programming and 
+      problem-solving skills while contributing to real-world software 
+      development projects.
+    </p><br><br>
+    <p>
+      B.sc Computer System Engineering<br>
+      <u> University of Engineering and Technology, Peshawar</u><br><br><br>
+      F.sc Computer science<br>
+      Matriculation<br>
+      <u>Frontier Model School & College Peshawar</u>
+    </p>
+  </section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h1 class="mb-5">Skills</h1>
+
+  <div class="row text-start">
+
+    <!-- Communication Languages -->
+    <div class="col-md-6 mb-4">
+      <h5 class="border-bottom pb-2">Communication Languages</h5>
+      <ul class="list-unstyled mt-3">
+        <li>English</li>
+        <li>Urdu</li>
+        <li>Pashto</li>
+      </ul>
+    </div>
+
+    <!-- Tools -->
+    <div class="col-md-6 mb-4">
+      <h5 class="border-bottom pb-2">Tools</h5>
+      <ul class="list-unstyled mt-3">
+        <li>VS Code</li>
+        <li>Ubuntu</li>
+        <li>Proteus</li>
+        <li>PSpice</li>
+        <li>MATLAB</li>
+        <li>ModelSim</li>
+        <li>QtSpim</li>
+        <li>Microsoft Word & PowerPoint</li>
+      </ul>
+    </div>
+
+    <!-- Programming Languages -->
+    <div class="col-md-6 mb-4">
+      <h5 class="border-bottom pb-2">Programming Languages</h5>
+      <ul class="list-unstyled mt-3">
+        <li>C / C++</li>
+        <li>MIPS Assembly</li>
+        <li>MATLAB</li>
+        <li>HTML</li>
+        <li>Verilog</li>
+      </ul>
+    </div>
+
+
+
+    <!-- Additional Skills -->
+    <div class="col-md-6 mb-4">
+      <h5 class="border-bottom pb-2">Additional Skills</h5>
+      python (basics), experience with microcontroller 
+      (Arduino, MSP430), good numerical and problem-solving skills. 
+      Familiarity with circuit boards, electrical equipment and sensors.
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h1>My Projects</h1>
+
+  <div class="row mt-4">
+
+    <!-- Front-End Web Project -->
+    <div class="col-md-6 mb-4">
+      <div class="card bg-dark text-white border-light h-100">
+        <div class="card-body">
+          <h5 class="card-title">Front-End Web Project</h5>
+          <p class="card-text">
+            Designed and developed a static website using HTML & CSS,
+            focusing on layout structure, styling, and responsive design.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mahjong Solitaire Game -->
+    <div class="col-md-6 mb-4">
+      <div class="card bg-dark text-white border-light h-100">
+        <div class="card-body">
+          <h5 class="card-title">Mahjong Solitaire Game</h5>
+          <p class="card-text">
+            Developed a Mahjong Solitaire game using C++ and the SFML library.
+            Implemented tile matching logic, game rules, audio effects,
+            and interactive gameplay.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Soccer Bot -->
+    <div class="col-md-6 mb-4">
+      <div class="card bg-dark text-white border-light h-100">
+        <div class="card-body">
+          <h5 class="card-title">Soccer Bot (Arduino + Bluetooth)</h5>
+          <p class="card-text">
+            Designed and built a soccer bot controlled via smartphone using
+            Arduino and a Bluetooth module. Programmed motor direction and speed
+            control, and integrated motors, wheels, and hardware components.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Text Display System -->
+    <div class="col-md-6 mb-4">
+      <div class="card bg-dark text-white border-light h-100">
+        <div class="card-body">
+          <h5 class="card-title">Text Display System (Arduino + LCD)</h5>
+          <p class="card-text">
+            Built a system to send text from a smartphone to an LCD screen
+            using Arduino and Bluetooth. Programmed in C to process input
+            and display real-time data on the LCD.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Calculator (MIPS Assembly) -->
+    <div class="col-md-6 mb-4">
+      <div class="card bg-dark text-white border-light h-100">
+        <div class="card-body">
+          <h5 class="card-title">Calculator (MIPS Assembly)</h5>
+          <p class="card-text">
+            Implemented a basic calculator using MIPS Assembly language.
+            Performed arithmetic operations using registers, system calls,
+            and control instructions.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Text Editor (Ubuntu) -->
+    <div class="col-md-6 mb-4">
+      <div class="card bg-dark text-white border-light h-100">
+        <div class="card-body">
+          <h5 class="card-title">Text Editor (Ubuntu)</h5>
+          <p class="card-text">
+            Developed a text editor in Ubuntu with basic operations such as
+            copy, search, and save, using system calls and low-level programming.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h1 class="mb-5">Contact</h1>
+
+  <div class="row justify-content-center text-start">
+    <div class="col-md-8">
+
+      <div class="mb-4">
+        <h5 class="border-bottom pb-2">&#9990; Phone</h5>
+        <p class="mt-2 mb-0">+92-334-9155144</p>
+      </div>
+
+      <div class="mb-4">
+        <h5 class="border-bottom pb-2"> &#9993; Email</h5>
+        <p class="mt-2 mb-0">nidasahar@gmail.com</p>
+      </div>
+
+      <div class="mb-4">
+        <h5 class="border-bottom pb-2">&#128279; LinkedIn</h5>
+        <p class="mt-2 mb-0">
+          <a href="https://www.linkedin.com/in/nida-sahar-a1059834a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="text-white text-decoration-none" target="_blank">
+            <u>linkedin.com/in/nida-sahar</u>
+          </a>
+        </p>
+      </div>
+
+      <div class="mb-4">
+        <h5 class="border-bottom pb-2">&#128187; GitHub</h5>
+        <p class="mt-2 mb-0">
+          <a href="https://github.com/nida-sahar" class="text-white text-decoration-none" target="_blank">
+            <u>github.com/nida-sahar</u>
+          </a>
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <footer class="mt-auto text-white-50">
+    <p>© 2026 Nida Sahar | Portfolio</p>
+  </footer>
+
+</div>
+
+<!-- Local Bootstrap JS -->
+<script src="assets/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
